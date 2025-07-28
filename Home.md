@@ -7,6 +7,10 @@ Welcome to the mricom_user_pack wiki!
 
 ### 日本海 (japan_sea/)
 
+contour_heatflux.py
+
+<img width="523" height="435" alt="heatflux_2023-06_latent" src="https://github.com/user-attachments/assets/fa200a8f-1e8d-4566-a7fd-7ef67ca39390" />
+
 contour_sst.py
 
 ![sst](https://github.com/user-attachments/assets/8bf6f789-c326-45e3-b9b0-f5b25e278df0)
