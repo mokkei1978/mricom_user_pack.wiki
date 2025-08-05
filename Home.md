@@ -11,6 +11,11 @@ contour_heatflux.py
 
 <img width="523" height="435" alt="heatflux_2023-06_latent" src="https://github.com/user-attachments/assets/fa200a8f-1e8d-4566-a7fd-7ef67ca39390" />
 
+contour_heatflux_anom.py
+
+<img width="503" height="435" alt="heatfluxa_2023-06_total" src="https://github.com/user-attachments/assets/dbcd94e6-5129-44be-9113-5d2152a8d57c" />
+
+
 contour_sst.py
 
 ![sst](https://github.com/user-attachments/assets/8bf6f789-c326-45e3-b9b0-f5b25e278df0)
