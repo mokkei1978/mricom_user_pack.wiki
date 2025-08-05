@@ -24,6 +24,10 @@ make_sst_ave.py, plot_sst_ave.py
 
 ![sst_ave](https://github.com/user-attachments/assets/a20d5d1f-ca28-4981-a156-ff0510d1b2e8)
 
+make_jra3q_ave.py, plot_heatflux_ave.py
+
+<img width="583" height="435" alt="heatflux_ave-total" src="https://github.com/user-attachments/assets/2492ddd0-445d-4990-9633-5235cb4791a5" />
+
 
 ### 矩形海 (rectangle/)
 
