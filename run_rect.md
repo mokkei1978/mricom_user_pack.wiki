@@ -4,7 +4,7 @@
 
 * 気象研究所にMRI.COM貸与申請を出す
 * GitHubの「rectangleパッケージ」MRICOM-rect にアクセスできることを確認する (URLは気象研に聞く)
-* 実行するマシンで git を使えることを確認する
+* 実行するマシンで git を使えると良い
 * fortranのコンパイル・コマンドを確認しておく
 
 ### コード取得から実行まで
@@ -12,4 +12,4 @@
 ```bash
 > git clone git@github.com:mri-ocean/MRICOM-rect.git
 ```
-README.md の「初期設定」と「実験の実行」を（分かりにくいけれども）頑張る。
+wget でzipパッケージとして取得することもできる。取得したら、README.md の「初期設定」と「実験の実行」を（分かりにくいけれども）頑張る。
