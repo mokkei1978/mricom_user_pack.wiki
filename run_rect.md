@@ -6,6 +6,7 @@
 * GitHubの「rectangleパッケージ」MRICOM-rect にアクセスできることを確認する (URLは気象研に聞く)
 * 実行するマシンで git を使えると良い
 * fortranのコンパイル・コマンドを確認しておく
+* [GitHub にSSHで接続できる](https://github.com/kugi-ocean/public/wiki/GitHub)ようにしておくと便利（必須ではない）
 
 ### コード取得から実行まで
 
